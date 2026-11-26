@@ -8,164 +8,166 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-31 10:11-0500\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-26 17:53+0000\n"
+"Last-Translator: Houfalafel <meow98317@gmail.com>\n"
+"Language-Team: Filipino <https://translate.luanti.ch/projects/mt-mods/"
+"basic_materials/fil/>\n"
 "Language: fil\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 "
 "|| n % 10 == 6 || n % 10 == 9);\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: craftitems.lua:4
 msgid "Plastic sheet"
-msgstr ""
+msgstr "Lamina ng plastic"
 
 #: craftitems.lua:9
 msgid "Plastic strips"
-msgstr ""
+msgstr "Piraso ng plastic"
 
 #: craftitems.lua:15
 msgid "Empty wire spool"
-msgstr ""
+msgstr "Kidkirang Walang Kawad"
 
 #: craftitems.lua:20
 msgid "Oil extract"
-msgstr ""
+msgstr "Katas na langis"
 
 #: craftitems.lua:25
 msgid "Unprocessed paraffin"
-msgstr ""
+msgstr "Di-pinrosesong parapina"
 
 #: craftitems.lua:30
 msgid "Uncooked Terracotta Base"
-msgstr ""
+msgstr "Di-lutong Basehan ng Terracotta"
 
 #: craftitems.lua:35
 msgid "Wet Cement"
-msgstr ""
+msgstr "Basang Semento"
 
 #: craftitems.lua:40
 msgid "Silicon lump"
-msgstr ""
+msgstr "Piraso ng silicon"
 
 #: craftitems.lua:45
 msgid "Simple Integrated Circuit"
-msgstr ""
+msgstr "Simpleng Integrated Circuit"
 
 #: craftitems.lua:50
 msgid "Simple Motor"
-msgstr ""
+msgstr "Simpleng Motor"
 
 #: craftitems.lua:55
 msgid "Heating element"
-msgstr ""
+msgstr "Elementong pampainit"
 
 #: craftitems.lua:60
 msgid "Simple energy crystal"
-msgstr ""
+msgstr "Simpleng pang-enerhiyang kristal"
 
 #: craftitems.lua:65
 msgid "Spool of steel wire"
-msgstr ""
+msgstr "Kidkiran ng aserong kawad"
 
 #: craftitems.lua:71
 msgid "Spool of copper wire"
-msgstr ""
+msgstr "Kidkiran ng tansong kawad"
 
 #: craftitems.lua:77
 msgid "Spool of silver wire"
-msgstr ""
+msgstr "Kidkiran ng pilak na kawad"
 
 #: craftitems.lua:83
 msgid "Spool of gold wire"
-msgstr ""
+msgstr "Kidkiran ng gintong kawad"
 
 #: craftitems.lua:89
 msgid "Spool of stainless steel wire"
-msgstr ""
+msgstr "Kidkiran ng stainless steel na kawad"
 
 #: craftitems.lua:95
 msgid "Spool of aluminum wire"
-msgstr ""
+msgstr "Kidkiran ng aliminum na kawad"
 
 #: craftitems.lua:101
 msgid "Steel Strip"
-msgstr ""
+msgstr "Piraso ng Asero"
 
 #: craftitems.lua:107
 msgid "Copper Strip"
-msgstr ""
+msgstr "Piraso ng Tanso"
 
 #: craftitems.lua:113
 msgid "Lead Strip"
-msgstr ""
+msgstr "Piraso ng Tingga"
 
 #: craftitems.lua:119
 msgid "Gold Strip"
-msgstr ""
+msgstr "Piraso ng Ginto"
 
 #: craftitems.lua:125
 msgid "Stainless Steel Strip"
-msgstr ""
+msgstr "Piraso ng Stainless Steel"
 
 #: craftitems.lua:131
 msgid "Aluminum Strip"
-msgstr ""
+msgstr "Piraso ng Aluminum"
 
 #: craftitems.lua:137
 msgid "Steel Bar"
-msgstr ""
+msgstr "Bara ng Asero"
 
 #: craftitems.lua:142
 msgid "Carbon Steel Bar"
-msgstr ""
+msgstr "Bara ng Aserong Karbon"
 
 #: craftitems.lua:147
 msgid "Stainless Steel Bar"
-msgstr ""
+msgstr "Bara ng Stainless Steel"
 
 #: craftitems.lua:152
 msgid "Aluminum Bar"
-msgstr ""
+msgstr "Bara ng Aluminum"
 
 #: craftitems.lua:157
 msgid "Chainlinks (brass)"
-msgstr ""
+msgstr "Tanikala (bronse)"
 
 #: craftitems.lua:163
 msgid "Chainlinks (steel)"
-msgstr ""
+msgstr "Tanikala (asero)"
 
 #: craftitems.lua:169
 msgid "Brass Ingot"
-msgstr ""
+msgstr "Linggote ng Bronse"
 
 #: craftitems.lua:174
 msgid "Steel gear"
-msgstr ""
+msgstr "Aserong gear"
 
 #: craftitems.lua:179
 msgid "Padlock"
-msgstr ""
+msgstr "Kandado"
 
 #: nodes.lua:6
 msgid "Cement"
-msgstr ""
+msgstr "Semento"
 
 #: nodes.lua:15
 msgid "Concrete Block"
-msgstr ""
+msgstr "Bloke ng kongkreto"
 
 #: nodes.lua:24
 msgid "Chain (steel, hanging)"
-msgstr ""
+msgstr "Tanikala (asero, nakasabit)"
 
 #: nodes.lua:40
 msgid "Chain (brass, hanging)"
-msgstr ""
+msgstr "Tanikala (bronse, nakasabit)"
 
 #: nodes.lua:56
 msgid "Brass Block"
-msgstr ""
+msgstr "Bloke ng Bronse"
