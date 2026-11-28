@@ -1,6 +1,6 @@
 local materials = xcompat.materials
 
-local have_hades_materials = minetest.get_modpath("hades_materials")
+local have_hades_materials = core.get_modpath("hades_materials")
 
 local function compress_craft(input)
 	local buffer = {}
@@ -22,10 +22,10 @@ local function compress_craft(input)
 end
 
 local function register_craft(input)
-	if minetest.get_modpath("rp_crafting") then
+	if core.get_modpath("rp_crafting") then
 		local rp_craft = compress_craft(input.recipe)
 		if #rp_craft > crafting.MAX_INPUTS then
-			minetest.log("error", "[basic_materials] unable to register craft for " .. input.output)
+			core.log("error", "[basic_materials] unable to register craft for " .. input.output)
 			return
 		end
 
@@ -34,7 +34,7 @@ local function register_craft(input)
 			items = rp_craft
 		})
 	else
-		minetest.register_craft(input)
+		core.register_craft(input)
 	end
 end
 
@@ -98,7 +98,7 @@ register_craft( {
 })
 
 if have_hades_materials then
-	minetest.clear_craft({
+	core.clear_craft({
 		type = "shapeless",
 		recipe = {"group:leaves", "group:leaves", "group:leaves", "group:leaves", "group:leaves", "group:leaves"}
 	})
@@ -112,20 +112,20 @@ register_craft({
 
 -- Cooking recipes
 if not have_hades_materials then
-	minetest.register_craft({
+	core.register_craft({
 		type = "cooking",
 		output = "basic_materials:plastic_sheet",
 		recipe = "basic_materials:paraffin",
 	})
 end
 
-minetest.register_craft({
+core.register_craft({
 	type = "cooking",
 	output = "basic_materials:paraffin",
 	recipe = "basic_materials:oil_extract",
 })
 
-minetest.register_craft({
+core.register_craft({
 	type = "cooking",
 	output = "basic_materials:cement_block",
 	recipe = "basic_materials:wet_cement",
@@ -133,19 +133,19 @@ minetest.register_craft({
 })
 
 -- Fuel recipes
-minetest.register_craft({
+core.register_craft({
 	type = "fuel",
 	recipe = "basic_materials:plastic_sheet",
 	burntime = 30,
 })
 
-minetest.register_craft({
+core.register_craft({
 	type = "fuel",
 	recipe = "basic_materials:oil_extract",
 	burntime = 30,
 })
 
-minetest.register_craft({
+core.register_craft({
 	type = "fuel",
 	recipe = "basic_materials:paraffin",
 	burntime = 30,

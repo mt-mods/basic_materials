@@ -1,0 +1,3 @@
+[linter]
+# provided by the optional dependency rp_crafting
+globals = ["crafting"]
