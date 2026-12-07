@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: basic_materials\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-31 10:11-0500\n"
-"PO-Revision-Date: 2026-12-07 00:55+0000\n"
+"PO-Revision-Date: 2026-12-07 05:55+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "basic_materials/de/>\n"
@@ -105,7 +105,7 @@ msgstr "Aluminiumstreifen"
 
 #: craftitems.lua:137
 msgid "Steel Bar"
-msgstr "Stahlstab"
+msgstr "Stahlstange"
 
 #: craftitems.lua:142
 msgid "Carbon Steel Bar"
